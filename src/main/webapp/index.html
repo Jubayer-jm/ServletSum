@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .add {
+            background: green;
+            color: white;
+        }
+
+        .sub {
+            background: orange;
+            color: white;
+        }
+
+        .mul {
+            background: blue;
+            color: white;
+        }
+
+        .view {
+            background: purple;
+            color: white;
+        }
+
+        .reverse {
+            background: #e91e63;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Simple Calculator</h1>
+
+
+    <!-- =========================
+         CALCULATOR SECTION
+         ========================= -->
+
+    <form action="calculate" method="post">
+
+        <input type="text"
+               name="name"
+               placeholder="Enter your name"
+               required>
+
+        <input type="number"
+               name="num1"
+               placeholder="Enter first number"
+               required>
+
+        <input type="number"
+               name="num2"
+               placeholder="Enter second number"
+               required>
+
+        <br>
+
+        <button class="add"
+                type="submit"
+                name="operation"
+                value="add">
+            Addition (+)
+        </button>
+
+        <button class="sub"
+                type="submit"
+                name="operation"
+                value="subtract">
+            Subtraction (-)
+        </button>
+
+        <button class="mul"
+                type="submit"
+                name="operation"
+                value="multiply">
+            Multiplication (×)
+        </button>
+
+    </form>
+
+
+    <br><br>
+
+
+    <!-- =========================
+         VIEW CALCULATOR RESULT
+         ========================= -->
+
+    <form action="view" method="get">
+
+        <button class="view" type="submit">
+            View Result
+        </button>
+
+    </form>
+
+
+    <br><br>
+
+
+    <!-- =========================
+         STRING REVERSE SECTION
+         ========================= -->
+
+    <h2>String Reverse</h2>
+
+    <form action="reverse" method="post">
+
+        <input type="text"
+               name="name"
+               placeholder="Enter your name"
+               required>
+
+        <input type="text"
+               name="text"
+               placeholder="Enter a string (e.g. CAT)"
+               required>
+
+        <br>
+
+        <button class="reverse" type="submit">
+            Reverse & Add
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
